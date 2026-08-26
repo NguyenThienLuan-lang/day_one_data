@@ -1,1 +1,4 @@
-# day_one_data
+# NGUYỄN THIÊN LUAN
+# NGUYÊN TUẤN MINH
+# NGUYỄN MINH HỮU
+# TRƯƠNG VIỆT KHANG 
