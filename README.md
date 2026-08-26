@@ -1,5 +1,3 @@
-# MEMBERS
-- <NGUYỄN THIÊN LUÂN>
-- <NGUYÊN TUẤN MINH>
-- <NGUYỄN MINH HỮU>
-- <TRƯƠNG VIỆT KHANG>
+Người thực hiện : Nguyễn Thiên Luân 
+Tên sản phẩm : 
+Mô tả cơ bản : 
